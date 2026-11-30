@@ -46,7 +46,7 @@
 
 ## 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=maityanisha254-bit&theme=discord&no-frame=true&margin-w=10)
+![Trophies](https://github-trophies.vercel.app/?username=maityanisha254-bit&theme=flat&row=1&column=6)
 
 ## 🌐 Connect With Me
 
