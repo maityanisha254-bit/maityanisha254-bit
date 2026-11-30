@@ -44,6 +44,10 @@
 
 </div>
 
+## 🏆 GitHub Trophies
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=maityanisha254-bit&theme=discord&no-frame=true&margin-w=10)
+
 ## 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maityanisha254-bit)
